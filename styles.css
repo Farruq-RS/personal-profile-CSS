@@ -1,0 +1,55 @@
+/* Global Styles */
+body {
+    background-color: rgb(249, 209, 209);
+    font-family: 'Times New Roman', Times, serif;
+    color: brown;
+    margin: 0; /* Remove default margin */
+    padding: 0; /* Remove default padding */
+}
+
+/*container for profile page */
+.profile-container {
+    width: 860px;
+    margin: 100px auto; /* Center the container horizontally */
+    border: 5px solid maroon;
+    padding: 50px;
+    box-sizing: border-box; /* Include padding and border in the element's total width */
+    background-color: lightcyan;
+}
+
+/*Headings*/
+h1, h2 {
+    color: maroon;
+    margin-bottom: 15px;
+    border: 1px dashed #a52a2a; /* temporary border to visualize the element's box */
+    padding: 10px; /*temporary padding inside headings */;
+}
+
+/*Paragraphs and Lists*/
+p {
+    line-height: 1.6;
+    margin-bottom: 20px;
+    border: 1px dashed #b54749; /* temporary border to visualize the element's box */
+    padding: 10px;
+}
+ul {
+    background-color: #ffe4e1;
+    padding: 15px 25px; /*top/bottom 15px, left/right 25px */
+    border-radius: 5px;
+    border: 1px solid #7b0c1ce6; /* temporary border to visualize the element's box */
+    margin-bottom: 20px;
+}
+li {
+    margin-bottom: 8px;
+}
+
+/*Images and Captions*/
+img {
+    padding: 5px;
+    border: 2px solid maroon;
+    max-width: 100%;
+    height: auto;
+}
+figcaption {
+    color: brown; /* Caption text color */
+}
